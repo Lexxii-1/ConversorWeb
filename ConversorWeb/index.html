@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ConvertApp</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>🔄 Convert<strong>App</strong></h1>
+    <p>Conversor de unidades rápido y sencillo</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Realiza tu conversión</h2>
+
+      <label>Categoría</label>
+      <select id="categoria">
+        <option value="">-- Selecciona --</option>
+        <option value="temperatura">🌡 Temperatura</option>
+        <option value="peso">⚖️ Peso</option>
+        <option value="distancia">📏 Distancia</option>
+      </select>
+
+      <div id="opciones-conversion" class="oculto">
+        <label>Tipo de conversión</label>
+        <select id="tipo"></select>
+
+        <label>Valor a convertir</label>
+        <input type="number" id="valor" placeholder="Ej: 25" />
+
+        <button id="btn-convertir">Convertir</button>
+        <p id="error" class="oculto"></p>
+      </div>
+
+      <div id="resultado" class="oculto">
+        <p class="res-label">Resultado</p>
+        <p id="res-valor"></p>
+        <p id="res-formula"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>ConvertApp &copy; 2025 — Conversor de unidades</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
